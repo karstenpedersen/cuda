@@ -66,7 +66,12 @@
   '';
 
   # https://devenv.sh/git-hooks/
-  # git-hooks.hooks.shellcheck.enable = true;
+  git-hooks.hooks = {
+    clang-format.enable = true;
+    nixfmt.enable = true;
+    ruff.enable = true;
+    ruff-format.enable = true;
+  };
 
   # See full reference at https://devenv.sh/reference/options/
 }
